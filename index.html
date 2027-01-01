@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Charcoal-grilled yakitori, hand-rolled sushi and Korean favourites in Baner, Pune. View the menu, book a table or order on WhatsApp.">
+<meta property="og:title" content="Shinjuku Yakitori &amp; Gung The Palace | Baner, Pune">
+<meta property="og:description" content="Yakitori, sushi and Korean favourites in Baner, Pune. Menu, booking and WhatsApp ordering.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./Source/public/images/noren.webp">
+<meta name="theme-color" content="#faf1df">
+<title>Shinjuku Yakitori &amp; Gung The Palace | Baner, Pune</title>
+<link rel="icon" href="./Source/public/images/lantern.svg"><link rel="stylesheet" href="Preview/guest.css?v=loader3"><style>/* Logo trace loader (The Lab) — brief lantern fade, never blocks */
+.logo-loader{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:var(--paper,#fcf7ed);
+ animation:loader-out .8s .55s var(--ease,cubic-bezier(.2,.68,.25,1)) both;pointer-events:none}
+.logo-loader img{width:min(100vw,65.14dvh);animation:loader-pulse .8s var(--ease,cubic-bezier(.2,.68,.25,1)) both}
+@keyframes loader-out{to{opacity:0;visibility:hidden}}
+@keyframes loader-pulse{from{opacity:0;transform:scale(.82)}55%{opacity:1}to{opacity:1;transform:scale(1)}}
+
+/* Logo-reveal footer (preview only): page lifts, big lantern logo revealed underneath */
+html{background:#161513}
+#root{position:relative;z-index:1;background:var(--paper,#fcf7ed);margin-bottom:min(84dvh,760px);box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.logo-reveal{position:fixed;left:0;right:0;bottom:0;height:min(84dvh,760px);z-index:0;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 110%,#3a2418 0%,#161513 62%);color:#fcf7ed;overflow:hidden}
+.logo-reveal-inner{display:flex;flex-direction:column;align-items:center;gap:1.2rem;text-align:center;padding:2rem 1rem;will-change:transform,opacity}
+.logo-reveal img{height:min(44dvh,380px);width:auto;filter:drop-shadow(0 0 44px rgba(255,120,60,.45))}
+.logo-reveal .lr-name{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,7vw,4.6rem);letter-spacing:.14em;line-height:1.05;text-transform:uppercase}
+.logo-reveal .lr-sub{font-size:clamp(.8rem,2.4vw,1rem);letter-spacing:.42em;text-transform:uppercase;color:#d8c9ae}
+@media (max-width:480px){.logo-reveal .lr-sub{letter-spacing:.24em;font-size:.72rem}}
+@media (prefers-reduced-motion:reduce){.logo-reveal-inner{transform:none!important;opacity:1!important}}
+
+/* Flipbook smooth turn (preview): no blank flash, curl shading */
+.spread{perspective:1600px}
+.leaf{transform-style:preserve-3d;backface-visibility:hidden}
+.leaf img{background:#efe3cb}
+.forward .leaf:last-child,.backward .leaf:first-child{animation:none}
+
+@keyframes turn-next-smooth{0%{transform:rotateY(-82deg);filter:brightness(.68)}45%{transform:rotateY(-34deg);filter:brightness(.88)}75%{transform:rotateY(-9deg);filter:brightness(.97)}100%{transform:rotateY(0);filter:brightness(1)}}
+@keyframes turn-prev-smooth{0%{transform:rotateY(82deg);filter:brightness(.68)}45%{transform:rotateY(34deg);filter:brightness(.88)}75%{transform:rotateY(9deg);filter:brightness(.97)}100%{transform:rotateY(0);filter:brightness(1)}}
+.forward .leaf:last-child::before,.backward .leaf:first-child::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;animation:curl-shade .68s cubic-bezier(.22,.61,.21,1) both}
+.forward .leaf:last-child::before{background:linear-gradient(90deg,rgba(30,16,4,.42),rgba(30,16,4,.12) 38%,transparent 62%)}
+.backward .leaf:first-child::before{background:linear-gradient(270deg,rgba(30,16,4,.42),rgba(30,16,4,.12) 38%,transparent 62%)}
+@keyframes curl-shade{0%{opacity:1}100%{opacity:0}}
+.flip-sound-btn{border:1px solid #f5e0c666;border-radius:50%;width:44px;height:44px;background:transparent;color:#fff0dc;font-size:18px;cursor:pointer;justify-self:end}
+@media (prefers-reduced-motion:reduce){.forward .leaf:last-child,.backward .leaf:first-child{animation-duration:.01s}}
+
+.flip-sheet{position:absolute;z-index:5;pointer-events:none;perspective:1500px}
+.flip-strip{position:absolute;top:0;height:100%;transform-style:preserve-3d;will-change:transform}
+.flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-repeat:no-repeat;overflow:hidden}
+.flip-back{transform:rotateY(180deg);background-color:#f3e7cf}
+.flip-back::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(120,85,40,.18),transparent 30%,transparent 70%,rgba(120,85,40,.12))}
+.flip-shade{position:absolute;inset:0;pointer-events:none}
+.flip-cast{position:absolute;top:0;height:100%;z-index:4;pointer-events:none;background:linear-gradient(90deg,rgba(20,10,2,.45),rgba(20,10,2,0) 70%)}
+
+#gungViewer{position:fixed;inset:0;z-index:90;background:#171310;color:#fff0dc;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:max(12px,env(safe-area-inset-top)) 3vw max(13px,env(safe-area-inset-bottom))}
+#gungViewer .gv-head{display:flex;align-items:center;gap:14px}
+#gungViewer .gv-head h2{font-family:"Cormorant Garamond",serif;font-size:1.7rem;margin:0;flex:1}
+#gungViewer .gv-head a{color:#fff0dc;text-decoration:none}
+#gungViewer .gv-close{border:1px solid #f5e0c666;border-radius:50%;width:44px;height:44px;background:transparent;color:#fff0dc;font-size:18px;cursor:pointer}
+#gungBookWrap{display:flex;align-items:center;justify-content:center;min-height:0;overflow:hidden}
+#gungBook{margin:auto;box-shadow:0 18px 50px rgba(0,0,0,.55)}#gungBook canvas{background:#2a211a}.stf__block{background:#241c15!important}
+#gungViewer .gv-tools{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+#gungViewer .gv-tools button{border:1px solid #f5e0c666;border-radius:50%;width:44px;height:44px;background:transparent;color:#fff0dc;font-size:18px;cursor:pointer}
+#gungViewer .gv-tools button:disabled{opacity:.35}
+#gungViewer select{border:1px solid #e4caa078;color:#fff0dc;background:#271f19;padding:10px;min-height:44px;font-size:.9rem;max-width:38vw}
+</style>
+</head><body><div class="logo-loader" aria-hidden="true"><img src="./Source/public/images/lantern.svg" alt="" width="54" height="72"></div><div id="root"></div><div class="logo-reveal" aria-hidden="true"><div class="logo-reveal-inner" id="logoRevealInner"><img src="./Source/public/images/lantern.svg" alt=""><div class="lr-name">Shinjuku Yakitori</div><div class="lr-sub">&amp; Gung The Palace · Baner, Pune</div></div></div><noscript>Please enable JavaScript to view the guest preview.</noscript>
+<script src="Preview/guest.js"></script><script src="Preview/page-flip.browser.js"></script><script>
+(function(){var inner=document.getElementById('logoRevealInner');if(!inner)return;
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduce)return;
+var ticking=false;
+function update(){ticking=false;var h=Math.min(innerHeight*0.84,760);
+var max=document.documentElement.scrollHeight-innerHeight;
+var start=max-h;var t=start>0?Math.min(1,Math.max(0,(scrollY-start)/h)):1;
+inner.style.opacity=(0.55+0.45*t).toFixed(3);
+inner.style.transform='translateY('+((1-t)*18)+'px) scale('+(0.96+0.04*t).toFixed(3)+')';}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+addEventListener('resize',update);update();})();
+</script>
+<script>
+(function(){
+var TOTAL=20,preloaded={},interacted=false,muted=localStorage.getItem('flipSoundMuted')==='1',ctx=null,lastKey=null;
+function src(i){return './Source/public/media/pages-hq/gung-'+String(i).padStart(2,'0')+'.jpg';}
+function preload(i){if(i<1||i>TOTAL||preloaded[i])return preloaded[i]||Promise.resolve();var im=new Image();im.decoding='async';im.src=src(i);preloaded[i]=(im.decode?im.decode().catch(function(){}):Promise.resolve());return preloaded[i];}
+function preloadAll(){var chain=Promise.resolve();for(var i=1;i<=TOTAL;i++){(function(n){chain=chain.then(function(){return preload(n);});})(i);}return chain;}
+window.__flipPreloadAll=preloadAll;window.__flipPreloadedCount=function(){return Object.keys(preloaded).length;};
+// Background preload after load (idle, sequential decode) so flips never flash blank
+if('requestIdleCallback' in window)requestIdleCallback(function(){preloadAll();},{timeout:2500});else setTimeout(preloadAll,600);
+document.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('.printed-menu'))preloadAll();},true);
+function ensureCtx(){if(!ctx){try{ctx=new (window.AudioContext||window.webkitAudioContext)();}catch(e){}}if(ctx&&ctx.state==='suspended')ctx.resume();return ctx;}
+function paperFlip(){if(muted||!interacted||document.hidden)return;var ac=ensureCtx();if(!ac)return;
+ var dur=0.42,buf=ac.createBuffer(1,ac.sampleRate*dur,ac.sampleRate),d=buf.getChannelData(0);
+ for(var i=0;i<d.length;i++){var t=i/d.length;d[i]=(Math.random()*2-1)*Math.sin(Math.PI*t)*(1-t*0.35);}
+ var srcNode=ac.createBufferSource();srcNode.buffer=buf;
+ var bp=ac.createBiquadFilter();bp.type='bandpass';bp.Q.value=0.7;
+ bp.frequency.setValueAtTime(900,ac.currentTime);
+ bp.frequency.exponentialRampToValueAtTime(2600,ac.currentTime+0.16);
+ bp.frequency.exponentialRampToValueAtTime(700,ac.currentTime+dur);
+ var g=ac.createGain();g.gain.setValueAtTime(0.0001,ac.currentTime);
+ g.gain.exponentialRampToValueAtTime(0.22,ac.currentTime+0.07);
+ g.gain.exponentialRampToValueAtTime(0.0001,ac.currentTime+dur);
+ srcNode.connect(bp);bp.connect(g);g.connect(ac.destination);srcNode.start();
+ window.__flipSoundCount=(window.__flipSoundCount||0)+1;}
+window.__flipSoundCount=0;
+function markInteract(){interacted=true;ensureCtx();}
+document.addEventListener('pointerdown',markInteract,true);
+document.addEventListener('keydown',markInteract,true);
+function currentKey(){var imgs=document.querySelectorAll('.book-canvas .leaf img');if(!imgs.length)return null;return Array.prototype.map.call(imgs,function(im){return im.getAttribute('src');}).join('|');}
+function addMuteBtn(){var tools=document.querySelector('.reader-tools');if(!tools||tools.querySelector('.flip-sound-btn'))return;
+ var b=document.createElement('button');b.type='button';b.className='flip-sound-btn';
+ b.setAttribute('aria-label',muted?'Unmute page flip sound':'Mute page flip sound');b.title=b.getAttribute('aria-label');
+ b.textContent=muted?'\u{1F507}':'\u{1F50A}';
+ b.addEventListener('click',function(ev){ev.stopPropagation();muted=!muted;localStorage.setItem('flipSoundMuted',muted?'1':'0');b.textContent=muted?'\u{1F507}':'\u{1F50A}';b.setAttribute('aria-label',muted?'Unmute page flip sound':'Mute page flip sound');});
+ tools.appendChild(b);}
+
+
+// Real page-flip viewer: StPageFlip 2.0.7 (MIT, github.com/Nodlik/StPageFlip)
+var TITLES=["Cover","Korean barbecue","Hot pots","Seafood","Sharing plates","Meat and sides","Chicken and noodles","Cutlets and rolls","Stews","Soups","Rice bowls","Rice platters","Cold noodles","Chinese Korean dishes","Noodles","Vegetarian specials","Vegetarian stews","Vegetarian rice and rolls","Drinks and desserts","Back cover"];
+var viewer=null,pf=null;
+function closeViewer(){if(pf){try{pf.destroy();}catch(e){}pf=null;}if(viewer){viewer.remove();viewer=null;}document.removeEventListener('keydown',viewerKeys,true);}
+function viewerKeys(e){if(!viewer)return;if(e.key==='Escape'){e.preventDefault();closeViewer();}else if(e.key==='ArrowRight'){e.preventDefault();pf&&pf.flipNext();}else if(e.key==='ArrowLeft'){e.preventDefault();pf&&pf.flipPrev();}}
+function openViewer(){
+ if(viewer||!window.St||!St.PageFlip)return;
+ preloadAll();
+ viewer=document.createElement('div');viewer.id='gungViewer';viewer.setAttribute('role','dialog');viewer.setAttribute('aria-label','Gung The Palace printed menu');
+ viewer.innerHTML='<div class="gv-head"><h2>Gung The Palace</h2><a href="./Source/public/media/gung-menu.pdf" target="_blank" rel="noopener noreferrer" download="Gung-The-Palace.pdf">PDF</a><button type="button" class="gv-close" aria-label="Close menu">&times;</button></div>'
+ +'<div id="gungBookWrap"><div id="gungBook"></div></div>'
+ +'<div class="gv-tools"><select aria-label="Go to menu page">'+TITLES.map(function(t,i){return '<option value="'+i+'">'+(i+1)+'. '+t+'</option>';}).join('')+'</select>'
+ +'<button type="button" class="gv-prev" aria-label="Previous menu page">&#8592;</button><span class="gv-count" aria-live="polite">1 / 20</span>'
+ +'<button type="button" class="gv-next" aria-label="Next menu page">&#8594;</button>'
+ +'<button type="button" class="flip-sound-btn" aria-label="Toggle page flip sound">'+(muted?'\u{1F507}':'\u{1F50A}')+'</button></div>';
+ document.body.appendChild(viewer);
+ var count=viewer.querySelector('.gv-count'),sel=viewer.querySelector('select');
+ var prev=viewer.querySelector('.gv-prev'),next=viewer.querySelector('.gv-next');
+ function sync(i){count.textContent=(i+1)+' / 20';sel.value=String(i);prev.disabled=i===0;next.disabled=i===19;}
+ var wrap=viewer.querySelector('#gungBookWrap');
+ var availW=wrap.clientWidth||innerWidth,availH=wrap.clientHeight||innerHeight*0.7;
+ var pageW=availW<800?Math.min(availW*0.96,availH*0.705):Math.min(availW*0.46,availH*0.705);
+ pf=new St.PageFlip(viewer.querySelector('#gungBook'),{
+  width:Math.round(pageW),height:Math.round(pageW/0.705),size:'fixed',
+  showCover:true,usePortrait:true,flippingTime:1900,maxShadowOpacity:0.55,drawShadow:true,
+  mobileScrollSupport:false,swipeDistance:24,clickEventForward:false,useMouseEvents:true,autoSize:true});
+ var imgs=[];for(var i=1;i<=20;i++)imgs.push(src(i));
+ pf.loadFromImages(imgs);
+ pf.on('flip',function(e){sync(e.data);});
+ pf.on('changeState',function(e){if(e.data==='flipping')paperFlip();});
+ prev.addEventListener('click',function(){pf.flipPrev();});
+ next.addEventListener('click',function(){pf.flipNext();});
+ sel.addEventListener('change',function(){pf.flip(parseInt(sel.value,10));});
+ viewer.querySelector('.gv-close').addEventListener('click',closeViewer);
+ viewer.querySelector('.flip-sound-btn').addEventListener('click',function(){muted=!muted;localStorage.setItem('flipSoundMuted',muted?'1':'0');this.textContent=muted?'\u{1F507}':'\u{1F50A}';});
+ document.addEventListener('keydown',viewerKeys,true);
+ sync(0);window.__gungViewerOpen=true;
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest&&e.target.closest('.printed-menu');
+ if(b){e.preventDefault();e.stopPropagation();markInteract();openViewer();}
+},true);
+
+var obs=new MutationObserver(function(){addMuteBtn();var k=currentKey();if(k&&lastKey&&k!==lastKey){paperFlip();
+ // preload neighbours of newly shown page first
+ var m=k.match(/gung-(\d+)\.jpg/g);if(m)m.forEach(function(x){var n=parseInt(x.slice(5,7),10);preload(n-2);preload(n-1);preload(n+1);preload(n+2);});}
+ if(k)lastKey=k;});
+obs.observe(document.body,{childList:true,subtree:true});
+})();
+</script>
+</body></html>
